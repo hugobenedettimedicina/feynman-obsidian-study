@@ -11,7 +11,7 @@ Nació de varios meses de estudio real en la carrera de medicina (pediatría, ne
 - **Los apuntes de clase tienen errores.** Si la IA usa tus notas como fuente de verdad, refuerza el error. La skill contrasta cada nota con guías actuales antes de preguntar y la corrige en el archivo.
 - **Entender no es recuperar.** Se puede explicar un concepto bien y fallar el número en frío. Por eso las cifras exactas tienen su propia ronda, al final, y los datos que fallan dos veces se practican solos y espaciados.
 - **El orden importa.** Primero se reconstruye el mapa conceptual siguiendo la nota; después se exigen los datos duros.
-- **La forma de corregir importa.** Primero la respuesta correcta y el porqué, en párrafos; nada de listas de ❌.
+- **La forma de corregir importa.** Primero la respuesta correcta y el porqué, en párrafos; nada de listas de incorrectos que terminan desmotivando.
 
 ## Qué hace
 
